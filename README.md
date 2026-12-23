@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://rookieenough.github.io/Orion-Data/app/?id=role-os-dados">
+    <img src="https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png" alt="Get it on Orion Store" width="220" />
+  </a>
+</p>
+
 ### EN — Role os Dados v1.0.0
 - **Role os Dados** Android release (`com.rollthebones.app`) by **DaneLabz** (built on **Freebuff**).
 - Full D&D dice set (**D4, D6, D8, D10, D12, D20, and D100**) rendered locally with **Three.js**.
