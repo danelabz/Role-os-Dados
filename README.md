@@ -1,50 +1,72 @@
-# 🎲 Role os Dados
+### EN — Role os Dados v1.0.0
+- **Role os Dados** Android release (`com.rollthebones.app`) by **DaneLabz** (built on **Freebuff**).
+- Full D&D dice set (**D4, D6, D8, D10, D12, D20, and D100**) rendered locally with **Three.js**.
+- Local player connections via **Bluetooth** or proximity for shared table rolls.
+- **Offline-first privacy:** runs without internet and sends nothing to external servers.
 
-Rolador de dados 3D rápido, offline e direto ao ponto para mesas de RPG (D&D e sistemas similares), com suporte a conexão local entre jogadores via Bluetooth ou aproximação.
+#### Installation
+1. Download the `.apk` attached to this release (or install via **Orion Store**).
+2. Allow installing apps from unknown sources for your browser or store if prompted, then install.
 
-**Versão atual:** `v1.0.3`  
-**Criado por:** DaneLabz (feito no Freebuff)  
-**Distribuição:** GitHub Releases & Orion Store (sem Play Store / App Store)
-
----
-
-## ✨ Recursos
-
-- **Todos os dados de D&D:** D4, D6, D8, D10, D12, D20 e D100 em renderização 3D fluida.
-- **Conexão local entre jogadores:** Compartilhe rolagens e jogue na mesma mesa via **Bluetooth** ou **aproximação**, sem depender de servidores externos.
-- **100% Offline & Privacidade:** Funciona sem internet. Nenhum dado é coletado ou enviado para servidores — todo o processamento acontece localmente no seu dispositivo.
-- **Interface leve:** Feito para abrir rápido durante a sessão e não distrair a mesa.
+#### Signing Certificate SHA-256 Fingerprint
+`E1:0D:E9:32:A8:5F:F8:59:40:D9:33:65:01:FD:87:E0:D8:22:C9:E4:BA:69:5D:12:CE:6D:1F:45:10:90:64:80`
 
 ---
 
-## 📥 Download e Instalação
+### PT-BR — Role os Dados v1.0.0
+- Versão Android de **Role os Dados** (`com.rollthebones.app`) por **DaneLabz** (feito no **Freebuff**).
+- Conjunto completo de dados de D&D (**D4, D6, D8, D10, D12, D20 e D100**) renderizado localmente com **Three.js**.
+- Conexão local entre jogadores via **Bluetooth** ou aproximação para rolagens compartilhadas na mesa.
+- **Privacidade offline primeiro:** funciona sem internet e não envia nada para servidores externos.
 
-Este app é distribuído de forma independente e gratuita via **APK** (fora da Google Play Store e App Store).
+#### Instalação
+1. Baixe o `.apk` anexado a esta release (ou instale pela **Orion Store**).
+2. Permita a instalação de apps de fontes desconhecidas no navegador ou na loja, se solicitado, e instale.
 
-1. Baixe a versão mais recente na aba **[Releases](../../releases)** aqui do GitHub ou diretamente pela **Orion Store**.
-2. No Android, permita a instalação de fontes desconhecidas para o navegador ou para a Orion Store quando solicitado.
-3. Instale o arquivo `RoleOsDados-v1.0.3.apk` e abra o app.
-
-> **Nota sobre permissões:** O app solicita apenas permissões necessárias para **Bluetooth / dispositivos próximos**, usadas exclusivamente para conectar os jogadores na mesma mesa.
-
----
-
-## 🛠️ Stack e Créditos
-
-- **Criação e desenvolvimento:** DaneLabz (base gerada no Freebuff)
-- **Motor 3D:** [Three.js](https://threejs.org/)
-- **Tipografia:** Cinzel e DM Sans (sob suas respectivas licenças)
+#### Impressão digital SHA-256 do certificado de assinatura
+`E1:0D:E9:32:A8:5F:F8:59:40:D9:33:65:01:FD:87:E0:D8:22:C9:E4:BA:69:5D:12:CE:6D:1F:45:10:90:64:80`
 
 ---
 
-## 📬 Contato e Suporte
+### DE — Role os Dados v1.0.0
+- Android-Release von **Role os Dados** (`com.rollthebones.app`) von **DaneLabz** (basiert auf **Freebuff**).
+- Vollständiges D&D-Würfelset (**D4, D6, D8, D10, D12, D20 und D100**), lokal gerendert mit **Three.js**.
+- Lokale Spieler-Verbindungen über **Bluetooth** oder Nähe für gemeinsame Tischwürfe.
+- **Offline-First-Datenschutz:** läuft ohne Internet und sendet nichts an externe Server.
 
-Encontrou algum bug ou quer sugerir uma melhoria?
-- **Issues:** Abra uma issue neste repositório.
-- **Portfólio / Canal:** danevendas / DaneLabz
+#### Installation
+1. Lade die an dieses Release angehängte `.apk`-Datei herunter (oder installiere über den **Orion Store**).
+2. Erlaube bei Bedarf die Installation aus unbekannten Quellen für Browser oder Store und installiere die App.
+
+#### SHA-256-Fingerabdruck des Signaturzertifikats
+`E1:0D:E9:32:A8:5F:F8:59:40:D9:33:65:01:FD:87:E0:D8:22:C9:E4:BA:69:5D:12:CE:6D:1F:45:10:90:64:80`
 
 ---
 
-## 📄 Licença
+### RU — Role os Dados v1.0.0
+- Android-релиз **Role os Dados** (`com.rollthebones.app`) от **DaneLabz** (на базе **Freebuff**).
+- Полный набор костей D&D (**D4, D6, D8, D10, D12, D20 и D100**) с локальным рендерингом на **Three.js**.
+- Локальное подключение игроков по **Bluetooth** или рядом находящимся устройствам для общих бросков за столом.
+- **Приватность с приоритетом офлайна:** работает без интернета и ничего не отправляет на внешние серверы.
 
-Licença a ser definida pelo autor antes da publicação final (ex.: MIT License ou todos os direitos reservados).
+#### Установка
+1. Скачайте `.apk`, прикреплённый к этому релизу (или установите через **Orion Store**).
+2. При запросе разрешите установку из неизвестных источников для браузера или магазина и выполните установку.
+
+#### Отпечаток сертификата подписи SHA-256
+`E1:0D:E9:32:A8:5F:F8:59:40:D9:33:65:01:FD:87:E0:D8:22:C9:E4:BA:69:5D:12:CE:6D:1F:45:10:90:64:80`
+
+---
+
+### ES — Role os Dados v1.0.0
+- Lanzamiento para Android de **Role os Dados** (`com.rollthebones.app`) por **DaneLabz** (hecho en **Freebuff**).
+- Set completo de dados de D&D (**D4, D6, D8, D10, D12, D20 y D100**) renderizado localmente con **Three.js**.
+- Conexión local entre jugadores por **Bluetooth** o cercanía para tiradas compartidas en mesa.
+- **Privacidad sin conexión primero:** funciona sin internet y no envía nada a servidores externos.
+
+#### Instalación
+1. Descarga el `.apk` adjunto a esta versión (o instálalo desde **Orion Store**).
+2. Permite instalar aplicaciones de orígenes desconocidos en tu navegador o tienda si se solicita e instala.
+
+#### Huella SHA-256 del certificado de firma
+`E1:0D:E9:32:A8:5F:F8:59:40:D9:33:65:01:FD:87:E0:D8:22:C9:E4:BA:69:5D:12:CE:6D:1F:45:10:90:64:80`
