@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141824" />
+      <stop offset="100%" stop-color="#0b0d14" />
+    </linearGradient>
+    <linearGradient id="diceFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#df7116" />
+      <stop offset="100%" stop-color="#a8430d" />
+    </linearGradient>
+    <linearGradient id="diceLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59a4a" />
+      <stop offset="100%" stop-color="#df7116" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+
+  
+  <polygon points="256,64 422,160 422,352 256,448 90,352 90,160" fill="url(#diceFill)" stroke="#ffffff" stroke-width="10" stroke-linejoin="round" />
+
+  
+  <polygon points="256,64 422,160 256,192 90,160" fill="url(#diceLight)" stroke="#000000" stroke-opacity="0.28" stroke-width="6" stroke-linejoin="round" />
+
+  
+  <polygon points="256,192 344,322 168,322" fill="#141824" fill-opacity="0.22" stroke="#ffffff" stroke-opacity="0.85" stroke-width="7" stroke-linejoin="round" />
+
+  
+  <g stroke="#ffffff" stroke-opacity="0.7" stroke-width="6" stroke-linecap="round">
+    <line x1="90" y1="160" x2="168" y2="322" />
+    <line x1="422" y1="160" x2="344" y2="322" />
+    <line x1="90" y1="352" x2="168" y2="322" />
+    <line x1="422" y1="352" x2="344" y2="322" />
+    <line x1="256" y1="448" x2="168" y2="322" />
+    <line x1="256" y1="448" x2="344" y2="322" />
+    <line x1="256" y1="64" x2="256" y2="192" />
+  </g>
+
+  
+  <text x="256" y="294" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="78" font-weight="700" fill="#ffffff" letter-spacing="2">20</text>
+</svg>
