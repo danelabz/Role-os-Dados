@@ -1,8 +1,17 @@
+### SCREENSHOTS
+
 <p align="center">
   <a href="https://rookieenough.github.io/Orion-Data/app/?id=role-os-dados">
     <img src="https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png" alt="Get it on Orion Store" width="220" />
   </a>
 </p>
+
+| | | |
+| :---: | :---: | :---: |
+| <img width="170" alt="SCS-D4" src="https://github.com/user-attachments/assets/880c5767-13cb-487f-b39d-ba93bfcdc12f" /> | <img width="170" alt="SCS-D6" src="https://github.com/user-attachments/assets/6a8cdc92-83d5-487d-b52e-a50a6a6183a7" /> | <img width="170" alt="SCS-D8" src="https://github.com/user-attachments/assets/d13edc22-0817-41b8-8d3c-ca6fe6d010cd" /> |
+| <img width="170" alt="SCS-D10" src="https://github.com/user-attachments/assets/c8b4e1ed-7a51-468e-8d68-08c871614300" /> | <img width="170" alt="SCS-D12" src="https://github.com/user-attachments/assets/4ef03833-7509-41c9-b267-caf7d68a91d3" /> | <img width="170" alt="SCS-D20" src="https://github.com/user-attachments/assets/006e013c-ef7a-42a6-a35c-dca1d85e056a" /> |
+| <img width="170" alt="SCS-D100" src="https://github.com/user-attachments/assets/33712df0-bb64-4279-845d-3e7f186d422a" /> | <img width="170" alt="SCS-Themes" src="https://github.com/user-attachments/assets/ca6192b2-e2aa-474c-a64f-b1b3059eaa36" /> | <img width="170" alt="SCS-Players" src="https://github.com/user-attachments/assets/d0729113-10aa-4746-87ff-325ed0754900" /> |
+| <img width="170" alt="SCS-History" src="https://github.com/user-attachments/assets/54c495ed-3b24-488b-a6c4-e3e02f055a2e" /> | | |
 
 ### EN — Role os Dados v1.0.0
 - **Role os Dados** Android release (`com.rollthebones.app`) by **DaneLabz** (built on **Freebuff**).
